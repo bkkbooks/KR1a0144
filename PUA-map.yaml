@@ -1,0 +1,19 @@
+text_id: KR1a0144
+total_unique: 15
+total_occurrences: 50
+entries:
+- {kr: KR0154, char: 􅂚, codepoint: U+10509A, count: 1}
+- {kr: KR0460, char: 􅇌, codepoint: U+1051CC, count: 1}
+- {kr: KR0691, char: 􅊳, codepoint: U+1052B3, count: 2}
+- {kr: KR0723, char: 􅋓, codepoint: U+1052D3, count: 2}
+- {kr: KR0990, char: 􅏞, codepoint: U+1053DE, count: 2}
+- {kr: KR0996, char: 􅏤, codepoint: U+1053E4, count: 6}
+- {kr: KR1363, char: 􅕓, codepoint: U+105553, count: 2}
+- {kr: KR1805, char: 􅜍, codepoint: U+10570D, count: 6}
+- {kr: KR2106, char: 􅠺, codepoint: U+10583A, count: 2}
+- {kr: KR2207, char: 􅢟, codepoint: U+10589F, count: 2}
+- {kr: KR2273, char: 􅣡, codepoint: U+1058E1, count: 12}
+- {kr: KR2358, char: 􅤶, codepoint: U+105936, count: 2}
+- {kr: KR2541, char: 􅧭, codepoint: U+1059ED, count: 6}
+- {kr: KR2783, char: 􅫟, codepoint: U+105ADF, count: 2}
+- {kr: KR3235, char: 􅲣, codepoint: U+105CA3, count: 2}
